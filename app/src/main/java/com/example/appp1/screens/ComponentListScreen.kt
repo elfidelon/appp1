@@ -49,7 +49,7 @@ fun ComponentListScreen(navController: NavController) {
                     selected = false,
                     onClick = {},
                     icon = { Icon(Icons.Default.Person, "") },
-                    label = { Text("Perfil") }
+                    label = { Text("Perfil23") }
                 )
             }
         }
